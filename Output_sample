@@ -1,0 +1,1713 @@
+Customers table created.
+Admins table created.
+Products table created.
+Orders table created.
+Order items table created.
+Default admin ready.
+All tables created successfully.
+
+========================================
+       E-COMMERCE MANAGEMENT SYSTEM
+========================================
+1. Customer
+2. Admin
+3. Exit
+========================================
+Enter choice : 1
+
+========================================
+          CUSTOMER ACCOUNT
+========================================
+1. Register
+2. Login
+3. Back
+========================================
+Enter choice : 1
+
+========================================
+          CUSTOMER REGISTRATION
+========================================
+Enter Username : Deepakmeti
+Enter Password : 4563280
+Enter Customer Name : MKdeepak
+Enter Gmail : Mkdeepak@gmail.com
+Enter Mobile Number : +91 6362656607
+Enter Address : raichur
+
+========================================
+Registration successful.
+You can now login.
+========================================
+
+========================================
+          CUSTOMER ACCOUNT
+========================================
+1. Register
+2. Login
+3. Back
+========================================
+Enter choice : 2
+
+========================================
+            CUSTOMER LOGIN
+========================================
+Enter Username : Deepakmeti
+Enter Password : 4563280
+
+Login successful.
+Welcome, MKdeepak
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 1
+
+================================
+        PRODUCT CATEGORIES
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+7. View All Products
+8. Back
+================================
+Enter choice : 1
+
+==========================================================================
+ID    PRODUCT                   PRICE           STOCK        CATEGORY            
+==========================================================================
+1     Mechanical Keyboard       ₹2499.00        30           Electronics         
+2     Mechanical Keyboard       ₹2499.00        30           Electronics         
+3     Wireless Mouse            ₹899.00         49           Electronics         
+4     Bluetooth Speaker         ₹1599.00        25           Electronics         
+5     USB-C Charger             ₹1299.00        40           Electronics         
+6     Power Bank                ₹999.00         45           Electronics         
+7     Wireless Earbuds          ₹1999.00        35           Electronics         
+8     Smart Watch               ₹2999.00        20           Electronics         
+9     Webcam                    ₹1799.00        25           Electronics         
+10    USB Flash Drive           ₹699.00         60           Electronics         
+11    Laptop Stand              ₹1499.00        27           Electronics         
+12    HDMI Cable                ₹499.00         80           Electronics         
+13    Wireless Headphones       ₹2499.00        28           Electronics         
+14    Smart LED Bulb            ₹799.00         45           Electronics         
+15    Bluetooth Keyboard        ₹1299.00        35           Electronics         
+16    Gaming Mouse Pad          ₹599.00         55           Electronics         
+17    Phone Holder              ₹399.00         70           Electronics         
+18    Tablet Stand              ₹699.00         40           Electronics         
+102   wallclock                 ₹565.00         4            Electronics         
+==========================================================================
+
+================================
+        PRODUCT CATEGORIES
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+7. View All Products
+8. Back
+================================
+Enter choice : 2
+
+==========================================================================
+ID    PRODUCT                   PRICE           STOCK        CATEGORY            
+==========================================================================
+19    Water Bottle              ₹599.00         80           Daily Use           
+20    Lunch Box                 ₹499.00         60           Daily Use           
+21    Travel Mug                ₹699.00         45           Daily Use           
+22    Umbrella                  ₹799.00         40           Daily Use           
+23    Backpack                  ₹1299.00        35           Daily Use           
+24    Wallet                    ₹599.00         50           Daily Use           
+25    Keychain                  ₹199.00         100          Daily Use           
+26    Travel Pillow             ₹899.00         30           Daily Use           
+27    Hand Towel                ₹249.00         90           Daily Use           
+28    Face Towel Set            ₹399.00         70           Daily Use           
+29    Electric Kettle           ₹1199.00        30           Daily Use           
+30    Alarm Clock               ₹599.00         45           Daily Use           
+31    Torch Light               ₹499.00         55           Daily Use           
+32    Sunglasses Case           ₹299.00         65           Daily Use           
+33    Reusable Shopping Bag     ₹249.00         100          Daily Use           
+34    Thermos Flask             ₹999.00         35           Daily Use           
+35    Desk Organizer            ₹449.00         50           Daily Use           
+==========================================================================
+
+================================
+        PRODUCT CATEGORIES
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+7. View All Products
+8. Back
+================================
+Enter choice : 3
+
+==========================================================================
+ID    PRODUCT                   PRICE           STOCK        CATEGORY            
+==========================================================================
+36    Cotton T-Shirt            ₹499.00         80           Clothing            
+37    Denim Jeans               ₹1499.00        45           Clothing            
+38    Casual Shirt              ₹899.00         50           Clothing            
+39    Hoodie                    ₹1299.00        35           Clothing            
+40    Track Pants               ₹799.00         60           Clothing            
+41    Formal Trousers           ₹1199.00        40           Clothing            
+42    Polo T-Shirt              ₹699.00         55           Clothing            
+43    Sports Shorts             ₹599.00         50           Clothing            
+44    Winter Jacket             ₹2499.00        25           Clothing            
+45    Sweatshirt                ₹999.00         40           Clothing            
+46    Kurta                     ₹899.00         45           Clothing            
+47    Cap                       ₹349.00         70           Clothing            
+48    Socks Pack                ₹399.00         80           Clothing            
+49    Raincoat                  ₹1199.00        30           Clothing            
+50    Formal Shirt              ₹999.00         45           Clothing            
+51    Cotton Shorts             ₹599.00         55           Clothing            
+52    Scarf                     ₹449.00         40           Clothing            
+==========================================================================
+
+================================
+        PRODUCT CATEGORIES
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+7. View All Products
+8. Back
+================================
+Enter choice : 5
+
+==========================================================================
+ID    PRODUCT                   PRICE           STOCK        CATEGORY            
+==========================================================================
+70    Yoga Mat                  ₹799.00         50           Sports & Fitness    
+71    Dumbbell Set              ₹1999.00        25           Sports & Fitness    
+72    Skipping Rope             ₹299.00         70           Sports & Fitness    
+73    Cricket Bat               ₹2499.00        18           Sports & Fitness    
+74    Football                  ₹899.00         35           Sports & Fitness    
+75    Basketball                ₹999.00         30           Sports & Fitness    
+76    Tennis Racket             ₹1999.00        20           Sports & Fitness    
+77    Badminton Racket          ₹999.00         40           Sports & Fitness    
+78    Resistance Bands          ₹699.00         45           Sports & Fitness    
+79    Gym Gloves                ₹499.00         50           Sports & Fitness    
+80    Running Shoes             ₹2499.00        30           Sports & Fitness    
+81    Sports Water Bottle       ₹499.00         60           Sports & Fitness    
+82    Exercise Ball             ₹999.00         25           Sports & Fitness    
+83    Pull Up Bar               ₹1299.00        20           Sports & Fitness    
+84    Kettlebell                ₹1499.00        25           Sports & Fitness    
+85    Wrist Support             ₹399.00         50           Sports & Fitness    
+==========================================================================
+
+================================
+        PRODUCT CATEGORIES
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+7. View All Products
+8. Back
+================================
+Enter choice : 6
+
+==========================================================================
+ID    PRODUCT                   PRICE           STOCK        CATEGORY            
+==========================================================================
+86    Java Programming          ₹699.00         40           Books               
+87    Database Management       ₹799.00         35           Books               
+88    Web Development           ₹899.00         30           Books               
+89    Data Structures           ₹999.00         30           Books               
+90    Computer Networks         ₹849.00         25           Books               
+91    Operating Systems         ₹899.00         25           Books               
+92    Python Programming        ₹749.00         40           Books               
+93    SQL for Beginners         ₹599.00         45           Books               
+94    Clean Code                ₹999.00         30           Books               
+95    Software Engineering      ₹899.00         25           Books               
+96    Artificial Intelligence   ₹1099.00        20           Books               
+97    Machine Learning          ₹1199.00        20           Books               
+98    Cloud Computing           ₹899.00         25           Books               
+99    Cyber Security            ₹999.00         30           Books               
+100   Spring Boot Guide         ₹899.00         35           Books               
+101   C Programming             ₹599.00         45           Books               
+==========================================================================
+
+================================
+        PRODUCT CATEGORIES
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+7. View All Products
+8. Back
+================================
+Enter choice : 6
+
+==========================================================================
+ID    PRODUCT                   PRICE           STOCK        CATEGORY            
+==========================================================================
+86    Java Programming          ₹699.00         40           Books               
+87    Database Management       ₹799.00         35           Books               
+88    Web Development           ₹899.00         30           Books               
+89    Data Structures           ₹999.00         30           Books               
+90    Computer Networks         ₹849.00         25           Books               
+91    Operating Systems         ₹899.00         25           Books               
+92    Python Programming        ₹749.00         40           Books               
+93    SQL for Beginners         ₹599.00         45           Books               
+94    Clean Code                ₹999.00         30           Books               
+95    Software Engineering      ₹899.00         25           Books               
+96    Artificial Intelligence   ₹1099.00        20           Books               
+97    Machine Learning          ₹1199.00        20           Books               
+98    Cloud Computing           ₹899.00         25           Books               
+99    Cyber Security            ₹999.00         30           Books               
+100   Spring Boot Guide         ₹899.00         35           Books               
+101   C Programming             ₹599.00         45           Books               
+==========================================================================
+
+================================
+        PRODUCT CATEGORIES
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+7. View All Products
+8. Back
+================================
+Enter choice : 8
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 2
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 11
+Enter Quantity : 1
+Product added to cart successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 22
+Enter Quantity : 1
+Product added to cart successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 44
+Enter Quantity : 2
+Product added to cart successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 1
+
+================================================================================
+ID       PRODUCT                   PRICE        QUANTITY     TOTAL          
+================================================================================
+11       Laptop Stand              ₹1499.00     1            ₹1499.00       
+22       Umbrella                  ₹799.00      1            ₹799.00        
+44       Winter Jacket             ₹2499.00     2            ₹4998.00       
+================================================================================
+Grand Total : ₹7296.00
+================================================================================
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 3
+
+================================================================================
+ID       PRODUCT                   PRICE        QUANTITY     TOTAL          
+================================================================================
+11       Laptop Stand              ₹1499.00     1            ₹1499.00       
+22       Umbrella                  ₹799.00      1            ₹799.00        
+44       Winter Jacket             ₹2499.00     2            ₹4998.00       
+================================================================================
+Grand Total : ₹7296.00
+================================================================================
+Enter Product ID : 44
+Enter New Quantity : 1
+Cart quantity updated successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 73
+Enter Quantity : 2
+Product added to cart successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 93
+Enter Quantity : 1
+Product added to cart successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 102
+Enter Quantity : 5
+Only 4 items are available.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 102
+Enter Quantity : 4
+Product added to cart successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 4
+
+================================================================================
+ID       PRODUCT                   PRICE        QUANTITY     TOTAL          
+================================================================================
+11       Laptop Stand              ₹1499.00     1            ₹1499.00       
+22       Umbrella                  ₹799.00      1            ₹799.00        
+44       Winter Jacket             ₹2499.00     1            ₹2499.00       
+73       Cricket Bat               ₹2499.00     2            ₹4998.00       
+93       SQL for Beginners         ₹599.00      1            ₹599.00        
+102      wallclock                 ₹565.00      4            ₹2260.00       
+================================================================================
+Grand Total : ₹12654.00
+================================================================================
+Enter Product ID : 102
+Product removed from cart.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 1
+
+================================================================================
+ID       PRODUCT                   PRICE        QUANTITY     TOTAL          
+================================================================================
+11       Laptop Stand              ₹1499.00     1            ₹1499.00       
+22       Umbrella                  ₹799.00      1            ₹799.00        
+44       Winter Jacket             ₹2499.00     1            ₹2499.00       
+73       Cricket Bat               ₹2499.00     2            ₹4998.00       
+93       SQL for Beginners         ₹599.00      1            ₹599.00        
+================================================================================
+Grand Total : ₹10394.00
+================================================================================
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 6
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 2
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 5
+Are you sure you want to clear the cart? (Y/N) : y
+Shopping cart cleared successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 1
+
+Your shopping cart is empty.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 11
+Enter Quantity : 1
+Product added to cart successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 2
+Enter Product ID : 73
+Enter Quantity : 2
+Product added to cart successfully.
+
+========================================
+             SHOPPING CART
+========================================
+1. View Cart
+2. Add Product
+3. Update Quantity
+4. Remove Product
+5. Clear Cart
+6. Back
+========================================
+Enter choice : 6
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 3
+
+========================================
+          ORDER PLACED SUCCESSFULLY
+========================================
+Order ID     : 4
+Total Amount : ₹6497.00
+Status       : PLACED
+========================================
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 5
+
+================================================================================
+                         MY ORDERS
+================================================================================
+
+Order ID      : 4
+Order Date    : 2026-08-09 01:30:57.0
+Status        : PLACED
+Total Amount  : ₹6497.00
+--------------------------------------------------------------------------------
+PRODUCT                   QUANTITY   PRICE           ITEM TOTAL     
+--------------------------------------------------------------------------------
+Laptop Stand              1          ₹1499.00        ₹1499.00       
+Cricket Bat               2          ₹2499.00        ₹4998.00       
+
+================================================================================
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 4
+Enter Order ID : 4
+
+================================================================================
+                         ORDER TRACKING
+================================================================================
+Order ID     : 4
+Order Date   : 2026-08-09 01:30:57.0
+Status       : PLACED
+Total Amount : ₹6497.00
+--------------------------------------------------------------------------------
+PRODUCT                   QUANTITY   PRICE           ITEM TOTAL     
+--------------------------------------------------------------------------------
+Laptop Stand              1          ₹1499.00        ₹1499.00       
+Cricket Bat               2          ₹2499.00        ₹4998.00       
+================================================================================
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 6
+
+Logged out successfully.
+
+========================================
+          CUSTOMER ACCOUNT
+========================================
+1. Register
+2. Login
+3. Back
+========================================
+Enter choice : 3
+
+========================================
+       E-COMMERCE MANAGEMENT SYSTEM
+========================================
+1. Customer
+2. Admin
+3. Exit
+========================================
+Enter choice : admin
+Invalid input. Please re-enter.
+Enter choice : 2
+
+========================================
+               ADMIN LOGIN
+========================================
+Enter Username : admin
+Enter Password : admin123
+
+Admin login successful.
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 6
+Enter Order ID : 4
+
+Current Status : PLACED
+
+================================
+       ORDER STATUS
+================================
+1. PLACED
+2. CONFIRMED
+3. SHIPPED
+4. OUT FOR DELIVERY
+5. DELIVERED
+6. CANCELLED
+================================
+Enter status choice : 3
+
+Order status updated successfully.
+Order ID : 4
+New Status : SHIPPED
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 8
+
+Admin logged out successfully.
+
+========================================
+       E-COMMERCE MANAGEMENT SYSTEM
+========================================
+1. Customer
+2. Admin
+3. Exit
+========================================
+Enter choice : 1
+
+========================================
+          CUSTOMER ACCOUNT
+========================================
+1. Register
+2. Login
+3. Back
+========================================
+Enter choice : Deepakmeti
+Invalid input. Please re-enter.
+Enter choice : 2
+
+========================================
+            CUSTOMER LOGIN
+========================================
+Enter Username : Deepakmeti
+Enter Password : 456328
+
+Invalid username or password.
+Try again? (Y/N) : y
+
+========================================
+            CUSTOMER LOGIN
+========================================
+Enter Username : Deepakmeti
+Enter Password : 4563280
+
+Login successful.
+Welcome, MKdeepak
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 4
+Enter Order ID : 4
+
+================================================================================
+                         ORDER TRACKING
+================================================================================
+Order ID     : 4
+Order Date   : 2026-08-09 01:30:57.0
+Status       : SHIPPED
+Total Amount : ₹6497.00
+--------------------------------------------------------------------------------
+PRODUCT                   QUANTITY   PRICE           ITEM TOTAL     
+--------------------------------------------------------------------------------
+Laptop Stand              1          ₹1499.00        ₹1499.00       
+Cricket Bat               2          ₹2499.00        ₹4998.00       
+================================================================================
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, MKdeepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 6
+
+Logged out successfully.
+
+========================================
+          CUSTOMER ACCOUNT
+========================================
+1. Register
+2. Login
+3. Back
+========================================
+Enter choice : 3
+
+========================================
+       E-COMMERCE MANAGEMENT SYSTEM
+========================================
+1. Customer
+2. Admin
+3. Exit
+========================================
+Enter choice : 2
+
+========================================
+               ADMIN LOGIN
+========================================
+Enter Username : admin
+Enter Password : admin123
+
+Admin login successful.
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 1
+
+================================
+          ADD PRODUCT
+================================
+Enter Product Name : Reebok bat
+Enter Description : MSD
+Enter Price : 999
+Enter Stock Quantity : 50
+
+================================
+       PRODUCT CATEGORY
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+================================
+Enter Category : 5
+
+Product added successfully.
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 2
+
+========================================
+             ALL PRODUCTS
+========================================
+================================================================================
+ID    PRODUCT                   PRICE        STOCK      CATEGORY            
+================================================================================
+1     Mechanical Keyboard       ₹2499.00     30         Electronics         
+2     Mechanical Keyboard       ₹2499.00     30         Electronics         
+3     Wireless Mouse            ₹899.00      49         Electronics         
+4     Bluetooth Speaker         ₹1599.00     25         Electronics         
+5     USB-C Charger             ₹1299.00     40         Electronics         
+6     Power Bank                ₹999.00      45         Electronics         
+7     Wireless Earbuds          ₹1999.00     35         Electronics         
+8     Smart Watch               ₹2999.00     20         Electronics         
+9     Webcam                    ₹1799.00     25         Electronics         
+10    USB Flash Drive           ₹699.00      60         Electronics         
+11    Laptop Stand              ₹1499.00     26         Electronics         
+12    HDMI Cable                ₹499.00      80         Electronics         
+13    Wireless Headphones       ₹2499.00     28         Electronics         
+14    Smart LED Bulb            ₹799.00      45         Electronics         
+15    Bluetooth Keyboard        ₹1299.00     35         Electronics         
+16    Gaming Mouse Pad          ₹599.00      55         Electronics         
+17    Phone Holder              ₹399.00      70         Electronics         
+18    Tablet Stand              ₹699.00      40         Electronics         
+19    Water Bottle              ₹599.00      80         Daily Use           
+20    Lunch Box                 ₹499.00      60         Daily Use           
+21    Travel Mug                ₹699.00      45         Daily Use           
+22    Umbrella                  ₹799.00      40         Daily Use           
+23    Backpack                  ₹1299.00     35         Daily Use           
+24    Wallet                    ₹599.00      50         Daily Use           
+25    Keychain                  ₹199.00      100        Daily Use           
+26    Travel Pillow             ₹899.00      30         Daily Use           
+27    Hand Towel                ₹249.00      90         Daily Use           
+28    Face Towel Set            ₹399.00      70         Daily Use           
+29    Electric Kettle           ₹1199.00     30         Daily Use           
+30    Alarm Clock               ₹599.00      45         Daily Use           
+31    Torch Light               ₹499.00      55         Daily Use           
+32    Sunglasses Case           ₹299.00      65         Daily Use           
+33    Reusable Shopping Bag     ₹249.00      100        Daily Use           
+34    Thermos Flask             ₹999.00      35         Daily Use           
+35    Desk Organizer            ₹449.00      50         Daily Use           
+36    Cotton T-Shirt            ₹499.00      80         Clothing            
+37    Denim Jeans               ₹1499.00     45         Clothing            
+38    Casual Shirt              ₹899.00      50         Clothing            
+39    Hoodie                    ₹1299.00     35         Clothing            
+40    Track Pants               ₹799.00      60         Clothing            
+41    Formal Trousers           ₹1199.00     40         Clothing            
+42    Polo T-Shirt              ₹699.00      55         Clothing            
+43    Sports Shorts             ₹599.00      50         Clothing            
+44    Winter Jacket             ₹2499.00     25         Clothing            
+45    Sweatshirt                ₹999.00      40         Clothing            
+46    Kurta                     ₹899.00      45         Clothing            
+47    Cap                       ₹349.00      70         Clothing            
+48    Socks Pack                ₹399.00      80         Clothing            
+49    Raincoat                  ₹1199.00     30         Clothing            
+50    Formal Shirt              ₹999.00      45         Clothing            
+51    Cotton Shorts             ₹599.00      55         Clothing            
+52    Scarf                     ₹449.00      40         Clothing            
+53    Non Stick Pan             ₹999.00      35         Home & Kitchen      
+54    Pressure Cooker           ₹1999.00     25         Home & Kitchen      
+55    Dinner Set                ₹2499.00     20         Home & Kitchen      
+56    Knife Set                 ₹899.00      34         Home & Kitchen      
+57    Cutting Board             ₹499.00      50         Home & Kitchen      
+58    Storage Container Set     ₹799.00      45         Home & Kitchen      
+59    Coffee Maker              ₹2499.00     20         Home & Kitchen      
+60    Mixer Grinder             ₹2999.00     25         Home & Kitchen      
+61    Toaster                   ₹1499.00     30         Home & Kitchen      
+62    Microwave Oven            ₹6999.00     15         Home & Kitchen      
+63    Water Bottle Set          ₹699.00      50         Home & Kitchen      
+64    Spice Rack                ₹599.00      35         Home & Kitchen      
+65    Tea Cups Set              ₹799.00      30         Home & Kitchen      
+66    Frying Pan                ₹899.00      40         Home & Kitchen      
+67    Kitchen Tongs             ₹299.00      60         Home & Kitchen      
+68    Chopping Knife            ₹399.00      55         Home & Kitchen      
+69    Dish Rack                 ₹999.00      25         Home & Kitchen      
+70    Yoga Mat                  ₹799.00      50         Sports & Fitness    
+71    Dumbbell Set              ₹1999.00     25         Sports & Fitness    
+72    Skipping Rope             ₹299.00      70         Sports & Fitness    
+73    Cricket Bat               ₹2499.00     16         Sports & Fitness    
+74    Football                  ₹899.00      35         Sports & Fitness    
+75    Basketball                ₹999.00      30         Sports & Fitness    
+76    Tennis Racket             ₹1999.00     20         Sports & Fitness    
+77    Badminton Racket          ₹999.00      40         Sports & Fitness    
+78    Resistance Bands          ₹699.00      45         Sports & Fitness    
+79    Gym Gloves                ₹499.00      50         Sports & Fitness    
+80    Running Shoes             ₹2499.00     30         Sports & Fitness    
+81    Sports Water Bottle       ₹499.00      60         Sports & Fitness    
+82    Exercise Ball             ₹999.00      25         Sports & Fitness    
+83    Pull Up Bar               ₹1299.00     20         Sports & Fitness    
+84    Kettlebell                ₹1499.00     25         Sports & Fitness    
+85    Wrist Support             ₹399.00      50         Sports & Fitness    
+86    Java Programming          ₹699.00      40         Books               
+87    Database Management       ₹799.00      35         Books               
+88    Web Development           ₹899.00      30         Books               
+89    Data Structures           ₹999.00      30         Books               
+90    Computer Networks         ₹849.00      25         Books               
+91    Operating Systems         ₹899.00      25         Books               
+92    Python Programming        ₹749.00      40         Books               
+93    SQL for Beginners         ₹599.00      45         Books               
+94    Clean Code                ₹999.00      30         Books               
+95    Software Engineering      ₹899.00      25         Books               
+96    Artificial Intelligence   ₹1099.00     20         Books               
+97    Machine Learning          ₹1199.00     20         Books               
+98    Cloud Computing           ₹899.00      25         Books               
+99    Cyber Security            ₹999.00      30         Books               
+100   Spring Boot Guide         ₹899.00      35         Books               
+101   C Programming             ₹599.00      45         Books               
+102   wallclock                 ₹565.00      4          Electronics         
+103   Reebok bat                ₹999.00      50         Sports & Fitness    
+================================================================================
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 3
+Enter Product ID : 103
+
+Current Product Details
+Product Name : Reebok bat
+Description : MSD
+Price : ₹999.0
+Stock : 50
+Category : Sports & Fitness
+
+Enter New Product Name : Reebok Bat
+Enter New Description : MSD
+Enter New Price : 19999
+Enter New Stock Quantity : 45
+
+================================
+       PRODUCT CATEGORY
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+================================
+Enter Category : 5
+
+Product updated successfully.
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 2
+
+========================================
+             ALL PRODUCTS
+========================================
+================================================================================
+ID    PRODUCT                   PRICE        STOCK      CATEGORY            
+================================================================================
+1     Mechanical Keyboard       ₹2499.00     30         Electronics         
+2     Mechanical Keyboard       ₹2499.00     30         Electronics         
+3     Wireless Mouse            ₹899.00      49         Electronics         
+4     Bluetooth Speaker         ₹1599.00     25         Electronics         
+5     USB-C Charger             ₹1299.00     40         Electronics         
+6     Power Bank                ₹999.00      45         Electronics         
+7     Wireless Earbuds          ₹1999.00     35         Electronics         
+8     Smart Watch               ₹2999.00     20         Electronics         
+9     Webcam                    ₹1799.00     25         Electronics         
+10    USB Flash Drive           ₹699.00      60         Electronics         
+11    Laptop Stand              ₹1499.00     26         Electronics         
+12    HDMI Cable                ₹499.00      80         Electronics         
+13    Wireless Headphones       ₹2499.00     28         Electronics         
+14    Smart LED Bulb            ₹799.00      45         Electronics         
+15    Bluetooth Keyboard        ₹1299.00     35         Electronics         
+16    Gaming Mouse Pad          ₹599.00      55         Electronics         
+17    Phone Holder              ₹399.00      70         Electronics         
+18    Tablet Stand              ₹699.00      40         Electronics         
+19    Water Bottle              ₹599.00      80         Daily Use           
+20    Lunch Box                 ₹499.00      60         Daily Use           
+21    Travel Mug                ₹699.00      45         Daily Use           
+22    Umbrella                  ₹799.00      40         Daily Use           
+23    Backpack                  ₹1299.00     35         Daily Use           
+24    Wallet                    ₹599.00      50         Daily Use           
+25    Keychain                  ₹199.00      100        Daily Use           
+26    Travel Pillow             ₹899.00      30         Daily Use           
+27    Hand Towel                ₹249.00      90         Daily Use           
+28    Face Towel Set            ₹399.00      70         Daily Use           
+29    Electric Kettle           ₹1199.00     30         Daily Use           
+30    Alarm Clock               ₹599.00      45         Daily Use           
+31    Torch Light               ₹499.00      55         Daily Use           
+32    Sunglasses Case           ₹299.00      65         Daily Use           
+33    Reusable Shopping Bag     ₹249.00      100        Daily Use           
+34    Thermos Flask             ₹999.00      35         Daily Use           
+35    Desk Organizer            ₹449.00      50         Daily Use           
+36    Cotton T-Shirt            ₹499.00      80         Clothing            
+37    Denim Jeans               ₹1499.00     45         Clothing            
+38    Casual Shirt              ₹899.00      50         Clothing            
+39    Hoodie                    ₹1299.00     35         Clothing            
+40    Track Pants               ₹799.00      60         Clothing            
+41    Formal Trousers           ₹1199.00     40         Clothing            
+42    Polo T-Shirt              ₹699.00      55         Clothing            
+43    Sports Shorts             ₹599.00      50         Clothing            
+44    Winter Jacket             ₹2499.00     25         Clothing            
+45    Sweatshirt                ₹999.00      40         Clothing            
+46    Kurta                     ₹899.00      45         Clothing            
+47    Cap                       ₹349.00      70         Clothing            
+48    Socks Pack                ₹399.00      80         Clothing            
+49    Raincoat                  ₹1199.00     30         Clothing            
+50    Formal Shirt              ₹999.00      45         Clothing            
+51    Cotton Shorts             ₹599.00      55         Clothing            
+52    Scarf                     ₹449.00      40         Clothing            
+53    Non Stick Pan             ₹999.00      35         Home & Kitchen      
+54    Pressure Cooker           ₹1999.00     25         Home & Kitchen      
+55    Dinner Set                ₹2499.00     20         Home & Kitchen      
+56    Knife Set                 ₹899.00      34         Home & Kitchen      
+57    Cutting Board             ₹499.00      50         Home & Kitchen      
+58    Storage Container Set     ₹799.00      45         Home & Kitchen      
+59    Coffee Maker              ₹2499.00     20         Home & Kitchen      
+60    Mixer Grinder             ₹2999.00     25         Home & Kitchen      
+61    Toaster                   ₹1499.00     30         Home & Kitchen      
+62    Microwave Oven            ₹6999.00     15         Home & Kitchen      
+63    Water Bottle Set          ₹699.00      50         Home & Kitchen      
+64    Spice Rack                ₹599.00      35         Home & Kitchen      
+65    Tea Cups Set              ₹799.00      30         Home & Kitchen      
+66    Frying Pan                ₹899.00      40         Home & Kitchen      
+67    Kitchen Tongs             ₹299.00      60         Home & Kitchen      
+68    Chopping Knife            ₹399.00      55         Home & Kitchen      
+69    Dish Rack                 ₹999.00      25         Home & Kitchen      
+70    Yoga Mat                  ₹799.00      50         Sports & Fitness    
+71    Dumbbell Set              ₹1999.00     25         Sports & Fitness    
+72    Skipping Rope             ₹299.00      70         Sports & Fitness    
+73    Cricket Bat               ₹2499.00     16         Sports & Fitness    
+74    Football                  ₹899.00      35         Sports & Fitness    
+75    Basketball                ₹999.00      30         Sports & Fitness    
+76    Tennis Racket             ₹1999.00     20         Sports & Fitness    
+77    Badminton Racket          ₹999.00      40         Sports & Fitness    
+78    Resistance Bands          ₹699.00      45         Sports & Fitness    
+79    Gym Gloves                ₹499.00      50         Sports & Fitness    
+80    Running Shoes             ₹2499.00     30         Sports & Fitness    
+81    Sports Water Bottle       ₹499.00      60         Sports & Fitness    
+82    Exercise Ball             ₹999.00      25         Sports & Fitness    
+83    Pull Up Bar               ₹1299.00     20         Sports & Fitness    
+84    Kettlebell                ₹1499.00     25         Sports & Fitness    
+85    Wrist Support             ₹399.00      50         Sports & Fitness    
+86    Java Programming          ₹699.00      40         Books               
+87    Database Management       ₹799.00      35         Books               
+88    Web Development           ₹899.00      30         Books               
+89    Data Structures           ₹999.00      30         Books               
+90    Computer Networks         ₹849.00      25         Books               
+91    Operating Systems         ₹899.00      25         Books               
+92    Python Programming        ₹749.00      40         Books               
+93    SQL for Beginners         ₹599.00      45         Books               
+94    Clean Code                ₹999.00      30         Books               
+95    Software Engineering      ₹899.00      25         Books               
+96    Artificial Intelligence   ₹1099.00     20         Books               
+97    Machine Learning          ₹1199.00     20         Books               
+98    Cloud Computing           ₹899.00      25         Books               
+99    Cyber Security            ₹999.00      30         Books               
+100   Spring Boot Guide         ₹899.00      35         Books               
+101   C Programming             ₹599.00      45         Books               
+102   wallclock                 ₹565.00      4          Electronics         
+103   Reebok Bat                ₹19999.00    45         Sports & Fitness    
+================================================================================
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 4
+Enter Product ID : 102
+
+Product : wallclock
+Are you sure you want to delete this product? (Y/N) : y
+
+Product deleted successfully.
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 2
+
+========================================
+             ALL PRODUCTS
+========================================
+================================================================================
+ID    PRODUCT                   PRICE        STOCK      CATEGORY            
+================================================================================
+1     Mechanical Keyboard       ₹2499.00     30         Electronics         
+2     Mechanical Keyboard       ₹2499.00     30         Electronics         
+3     Wireless Mouse            ₹899.00      49         Electronics         
+4     Bluetooth Speaker         ₹1599.00     25         Electronics         
+5     USB-C Charger             ₹1299.00     40         Electronics         
+6     Power Bank                ₹999.00      45         Electronics         
+7     Wireless Earbuds          ₹1999.00     35         Electronics         
+8     Smart Watch               ₹2999.00     20         Electronics         
+9     Webcam                    ₹1799.00     25         Electronics         
+10    USB Flash Drive           ₹699.00      60         Electronics         
+11    Laptop Stand              ₹1499.00     26         Electronics         
+12    HDMI Cable                ₹499.00      80         Electronics         
+13    Wireless Headphones       ₹2499.00     28         Electronics         
+14    Smart LED Bulb            ₹799.00      45         Electronics         
+15    Bluetooth Keyboard        ₹1299.00     35         Electronics         
+16    Gaming Mouse Pad          ₹599.00      55         Electronics         
+17    Phone Holder              ₹399.00      70         Electronics         
+18    Tablet Stand              ₹699.00      40         Electronics         
+19    Water Bottle              ₹599.00      80         Daily Use           
+20    Lunch Box                 ₹499.00      60         Daily Use           
+21    Travel Mug                ₹699.00      45         Daily Use           
+22    Umbrella                  ₹799.00      40         Daily Use           
+23    Backpack                  ₹1299.00     35         Daily Use           
+24    Wallet                    ₹599.00      50         Daily Use           
+25    Keychain                  ₹199.00      100        Daily Use           
+26    Travel Pillow             ₹899.00      30         Daily Use           
+27    Hand Towel                ₹249.00      90         Daily Use           
+28    Face Towel Set            ₹399.00      70         Daily Use           
+29    Electric Kettle           ₹1199.00     30         Daily Use           
+30    Alarm Clock               ₹599.00      45         Daily Use           
+31    Torch Light               ₹499.00      55         Daily Use           
+32    Sunglasses Case           ₹299.00      65         Daily Use           
+33    Reusable Shopping Bag     ₹249.00      100        Daily Use           
+34    Thermos Flask             ₹999.00      35         Daily Use           
+35    Desk Organizer            ₹449.00      50         Daily Use           
+36    Cotton T-Shirt            ₹499.00      80         Clothing            
+37    Denim Jeans               ₹1499.00     45         Clothing            
+38    Casual Shirt              ₹899.00      50         Clothing            
+39    Hoodie                    ₹1299.00     35         Clothing            
+40    Track Pants               ₹799.00      60         Clothing            
+41    Formal Trousers           ₹1199.00     40         Clothing            
+42    Polo T-Shirt              ₹699.00      55         Clothing            
+43    Sports Shorts             ₹599.00      50         Clothing            
+44    Winter Jacket             ₹2499.00     25         Clothing            
+45    Sweatshirt                ₹999.00      40         Clothing            
+46    Kurta                     ₹899.00      45         Clothing            
+47    Cap                       ₹349.00      70         Clothing            
+48    Socks Pack                ₹399.00      80         Clothing            
+49    Raincoat                  ₹1199.00     30         Clothing            
+50    Formal Shirt              ₹999.00      45         Clothing            
+51    Cotton Shorts             ₹599.00      55         Clothing            
+52    Scarf                     ₹449.00      40         Clothing            
+53    Non Stick Pan             ₹999.00      35         Home & Kitchen      
+54    Pressure Cooker           ₹1999.00     25         Home & Kitchen      
+55    Dinner Set                ₹2499.00     20         Home & Kitchen      
+56    Knife Set                 ₹899.00      34         Home & Kitchen      
+57    Cutting Board             ₹499.00      50         Home & Kitchen      
+58    Storage Container Set     ₹799.00      45         Home & Kitchen      
+59    Coffee Maker              ₹2499.00     20         Home & Kitchen      
+60    Mixer Grinder             ₹2999.00     25         Home & Kitchen      
+61    Toaster                   ₹1499.00     30         Home & Kitchen      
+62    Microwave Oven            ₹6999.00     15         Home & Kitchen      
+63    Water Bottle Set          ₹699.00      50         Home & Kitchen      
+64    Spice Rack                ₹599.00      35         Home & Kitchen      
+65    Tea Cups Set              ₹799.00      30         Home & Kitchen      
+66    Frying Pan                ₹899.00      40         Home & Kitchen      
+67    Kitchen Tongs             ₹299.00      60         Home & Kitchen      
+68    Chopping Knife            ₹399.00      55         Home & Kitchen      
+69    Dish Rack                 ₹999.00      25         Home & Kitchen      
+70    Yoga Mat                  ₹799.00      50         Sports & Fitness    
+71    Dumbbell Set              ₹1999.00     25         Sports & Fitness    
+72    Skipping Rope             ₹299.00      70         Sports & Fitness    
+73    Cricket Bat               ₹2499.00     16         Sports & Fitness    
+74    Football                  ₹899.00      35         Sports & Fitness    
+75    Basketball                ₹999.00      30         Sports & Fitness    
+76    Tennis Racket             ₹1999.00     20         Sports & Fitness    
+77    Badminton Racket          ₹999.00      40         Sports & Fitness    
+78    Resistance Bands          ₹699.00      45         Sports & Fitness    
+79    Gym Gloves                ₹499.00      50         Sports & Fitness    
+80    Running Shoes             ₹2499.00     30         Sports & Fitness    
+81    Sports Water Bottle       ₹499.00      60         Sports & Fitness    
+82    Exercise Ball             ₹999.00      25         Sports & Fitness    
+83    Pull Up Bar               ₹1299.00     20         Sports & Fitness    
+84    Kettlebell                ₹1499.00     25         Sports & Fitness    
+85    Wrist Support             ₹399.00      50         Sports & Fitness    
+86    Java Programming          ₹699.00      40         Books               
+87    Database Management       ₹799.00      35         Books               
+88    Web Development           ₹899.00      30         Books               
+89    Data Structures           ₹999.00      30         Books               
+90    Computer Networks         ₹849.00      25         Books               
+91    Operating Systems         ₹899.00      25         Books               
+92    Python Programming        ₹749.00      40         Books               
+93    SQL for Beginners         ₹599.00      45         Books               
+94    Clean Code                ₹999.00      30         Books               
+95    Software Engineering      ₹899.00      25         Books               
+96    Artificial Intelligence   ₹1099.00     20         Books               
+97    Machine Learning          ₹1199.00     20         Books               
+98    Cloud Computing           ₹899.00      25         Books               
+99    Cyber Security            ₹999.00      30         Books               
+100   Spring Boot Guide         ₹899.00      35         Books               
+101   C Programming             ₹599.00      45         Books               
+103   Reebok Bat                ₹19999.00    45         Sports & Fitness    
+================================================================================
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 1
+
+================================
+          ADD PRODUCT
+================================
+Enter Product Name : .net book
+Enter Description : full stack
+Enter Price : 5999
+Enter Stock Quantity : 5
+
+================================
+       PRODUCT CATEGORY
+================================
+1. Electronics
+2. Daily Use
+3. Clothing
+4. Home & Kitchen
+5. Sports & Fitness
+6. Books
+================================
+Enter Category : 6
+
+Product added successfully.
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 5
+
+==========================================================================================
+ORDER ID CUSTOMER             ORDER DATE                TOTAL           STATUS       PHONE          
+==========================================================================================
+4        MKdeepak             2026-08-09 01:30:57.0     ₹6497.00     SHIPPED         +916362656607  
+3        Deepakmeti           2026-08-09 01:13:45.0     ₹2398.00     CONFIRMED       +919845960853  
+2        Deepakmeti           2026-08-09 01:12:05.0     ₹7996.00     OUT FOR DELIVERY +919845960853  
+1        Meti                 2026-08-09 01:04:15.0     ₹899.00      CONFIRMED       +918073308668  
+==========================================================================================
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 6
+Enter Order ID : 4
+
+Current Status : SHIPPED
+
+================================
+       ORDER STATUS
+================================
+1. PLACED
+2. CONFIRMED
+3. SHIPPED
+4. OUT FOR DELIVERY
+5. DELIVERED
+6. CANCELLED
+================================
+Enter status choice : 3
+
+Order status updated successfully.
+Order ID : 4
+New Status : SHIPPED
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 6
+Enter Order ID : 1
+
+Current Status : CONFIRMED
+
+================================
+       ORDER STATUS
+================================
+1. PLACED
+2. CONFIRMED
+3. SHIPPED
+4. OUT FOR DELIVERY
+5. DELIVERED
+6. CANCELLED
+================================
+Enter status choice : 5
+
+Order status updated successfully.
+Order ID : 1
+New Status : DELIVERED
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 7
+
+==============================================
+           ALL CUSTOMER DETAILS
+==============================================
+
+Customer ID   : 1
+Customer Name : deepak
+Username      : deepk
+Email         : deepak@gmail.com
+Phone         : +918150003497
+Address       : raichur
+----------------------------------------------
+
+Customer ID   : 2
+Customer Name : Meti
+Username      : meti
+Email         : meti@gmail.com
+Phone         : +918073308668
+Address       : raichur
+----------------------------------------------
+
+Customer ID   : 3
+Customer Name : Deepakmeti
+Username      : Deepak
+Email         : tommymeti@gmail.com
+Phone         : +919845960853
+Address       : Raichur
+----------------------------------------------
+
+Customer ID   : 4
+Customer Name : MKdeepak
+Username      : Deepakmeti
+Email         : mkdeepak@gmail.com
+Phone         : +916362656607
+Address       : raichur
+----------------------------------------------
+
+========================================
+              ADMIN MENU
+========================================
+Welcome, admin
+========================================
+1. Add Product
+2. View Products
+3. Update Product
+4. Delete Product
+5. View Orders
+6. Update Order Status
+7. View Customers
+8. Logout
+========================================
+Enter choice : 8
+
+Admin logged out successfully.
+
+========================================
+       E-COMMERCE MANAGEMENT SYSTEM
+========================================
+1. Customer
+2. Admin
+3. Exit
+========================================
+Enter choice : 1
+
+========================================
+          CUSTOMER ACCOUNT
+========================================
+1. Register
+2. Login
+3. Back
+========================================
+Enter choice : 2
+
+========================================
+            CUSTOMER LOGIN
+========================================
+Enter Username : deepk
+Enter Password : 123456
+
+Login successful.
+Welcome, deepak
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, deepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 5
+
+================================================================================
+                         MY ORDERS
+================================================================================
+
+No orders found.
+
+================================================================================
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, deepak
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 6
+
+Logged out successfully.
+
+========================================
+          CUSTOMER ACCOUNT
+========================================
+1. Register
+2. Login
+3. Back
+========================================
+Enter choice : 2
+
+========================================
+            CUSTOMER LOGIN
+========================================
+Enter Username : meti
+Enter Password : 123456
+
+Login successful.
+Welcome, Meti
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, Meti
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 5
+
+================================================================================
+                         MY ORDERS
+================================================================================
+
+Order ID      : 1
+Order Date    : 2026-08-09 01:04:15.0
+Status        : DELIVERED
+Total Amount  : ₹899.00
+--------------------------------------------------------------------------------
+PRODUCT                   QUANTITY   PRICE           ITEM TOTAL     
+--------------------------------------------------------------------------------
+Wireless Mouse            1          ₹899.00         ₹899.00        
+
+================================================================================
+
+========================================
+            CUSTOMER MENU
+========================================
+Welcome, Meti
+========================================
+1. View Products
+2. Shopping Cart
+3. Place Order
+4. Order Tracking
+5. My Orders
+6. Logout
+========================================
+Enter choice : 
